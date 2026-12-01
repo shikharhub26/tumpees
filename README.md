@@ -10,7 +10,7 @@ npm run dev        # http://localhost:5173 (also on your Wi-Fi, see the "Network
 npm run build      # static site in dist/ — deploy to Vercel / Netlify / any static host
 ```
 
-For a static host, add an SPA fallback (all routes → `index.html`), e.g. on Netlify a `_redirects` file with `/* /index.html 200`.
+The build is portable: it uses hash routing (`/#/shop`) and relative asset paths (`base: './'`), so `dist/` works on any static host or sub-path with no SPA-fallback/redirect config.
 
 ## Edit content
 

@@ -52,7 +52,7 @@ export function Nav() {
             <NavLink to="/shop?c=babywear">Baby wear</NavLink>
             <NavLink to="/shop?c=blankets">Blankets</NavLink>
           </nav>
-          <Link to="/" className="nav__logo" aria-label="Tumpees home"><img src="/img/logo.png" alt="Tumpees — Handmade with Heart" /></Link>
+          <Link to="/" className="nav__logo" aria-label="Tumpees home"><img src="img/logo.png" alt="Tumpees — Handmade with Heart" /></Link>
           <nav className="nav__links nav__links--right">
             <NavLink to="/story">Our story</NavLink>
             <NavLink to="/contact">Contact</NavLink>
@@ -89,7 +89,7 @@ export function Footer() {
       </svg>
       <div className="footer__inner container">
         <div className="footer__brand">
-          <img src="/img/logo.png" alt="Tumpees" className="footer__logo" />
+          <img src="img/logo.png" alt="Tumpees" className="footer__logo" />
           <p className="script">{BRAND.line}</p>
           <p>Handmade knits & crochet for little ones — slow-made, small-batch and rooted in India.</p>
           <div className="footer__social">

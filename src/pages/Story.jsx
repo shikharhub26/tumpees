@@ -28,10 +28,10 @@ export default function Story() {
       <section className="container split">
         <div className="split__media" data-reveal="left">
           <PhotoFilm shots={[
-            { src: '/img/elephant-detail.webp', caption: 'Hand-stitched details' },
-            { src: '/img/throw-closeup.webp', caption: 'Squares joined by hand' },
-            { src: '/img/texture-bear.webp', caption: 'Every face is a little different' },
-            { src: '/img/blanket-blue-folded.webp', caption: 'Cable & leaf, row by row' },
+            { src: 'img/elephant-detail.webp', caption: 'Hand-stitched details' },
+            { src: 'img/throw-closeup.webp', caption: 'Squares joined by hand' },
+            { src: 'img/texture-bear.webp', caption: 'Every face is a little different' },
+            { src: 'img/blanket-blue-folded.webp', caption: 'Cable & leaf, row by row' },
           ]} />
         </div>
         <div className="split__copy" data-reveal="right">
@@ -63,7 +63,7 @@ export default function Story() {
 
       <section className="container split split--rev">
         <div className="split__media" data-reveal="right">
-          <LoopVideo src="/video/hero.mp4" poster="/video/hero.webp" className="split__video" label="Hands knitting" />
+          <LoopVideo src="video/hero.mp4" poster="video/hero.webp" className="split__video" label="Hands knitting" />
         </div>
         <div className="split__copy" data-reveal="left">
           <h2 className="display">Why slow is better</h2>
@@ -75,7 +75,7 @@ export default function Story() {
 
       <section className="section container">
         <div className="mosaic" data-stagger>
-          {['elephant-kids', 'throw-relax', 'blanket-burgundy-baby', 'bag-green-model', 'newborn-baby', 'throw-closeup2'].map((g) => <img key={g} src={`/img/${g}.webp`} alt="" loading="lazy" />)}
+          {['elephant-kids', 'throw-relax', 'blanket-burgundy-baby', 'bag-green-model', 'newborn-baby', 'throw-closeup2'].map((g) => <img key={g} src={`img/${g}.webp`} alt="" loading="lazy" />)}
         </div>
       </section>
     </div>

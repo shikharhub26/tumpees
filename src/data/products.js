@@ -1,5 +1,5 @@
 // Prices are placeholders (INR) — adjust freely.
-const img = (n) => `/img/${n}.webp`
+const img = (n) => `img/${n}.webp`
 
 export const BRAND = {
   name: 'Tumpees',

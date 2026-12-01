@@ -55,10 +55,10 @@ function Hero() {
         </div>
         <div className="hero__visual">
           <div className="hero__arch">
-            <LoopVideo src="/video/hero.mp4" poster="/video/hero.webp" label="Hands knitting with mustard yarn" className="hero__video" />
+            <LoopVideo src="video/hero.mp4" poster="video/hero.webp" label="Hands knitting with mustard yarn" className="hero__video" />
           </div>
-          <img className="hero__float hero__float--1" src="/img/bag-mustard.webp" alt="" />
-          <img className="hero__float hero__float--2" src="/img/blanket-stack.webp" alt="" />
+          <img className="hero__float hero__float--1" src="img/bag-mustard.webp" alt="" />
+          <img className="hero__float hero__float--2" src="img/blanket-stack.webp" alt="" />
           <div className="hero__float hero__float--3 sticker sticker--big">Handmade<br />with ♥</div>
           <YarnBall className="hero__ball" size={110} color="var(--pink)" />
         </div>
@@ -92,10 +92,10 @@ function Statement() {
 function Process() {
   const ref = useRef(null)
   const steps = [
-    { n: '01', t: 'Natural, skin-kind yarn', d: 'We start with soft yarns chosen for little skin, in colours inspired by Indian festivals, fields and spice markets.', img: '/img/throw-closeup2.webp', c: 'var(--mustard)' },
-    { n: '02', t: 'Made stitch by stitch', d: 'Each piece is knitted or crocheted entirely by hand — a single throw takes days of patient work.', img: '/img/texture-bear.webp', c: 'var(--pink)' },
-    { n: '03', t: 'Finished with care', d: 'Appliqués are made separately and sewn on by hand. Every seam, button and pom-pom is checked twice.', img: '/img/elephant-detail.webp', c: 'var(--sky)' },
-    { n: '04', t: 'Packed & sent with love', d: 'Folded, tagged and dispatched from our studio in Chandigarh to doorsteps across India.', img: '/img/blanket-stack.webp', c: 'var(--mint)' },
+    { n: '01', t: 'Natural, skin-kind yarn', d: 'We start with soft yarns chosen for little skin, in colours inspired by Indian festivals, fields and spice markets.', img: 'img/throw-closeup2.webp', c: 'var(--mustard)' },
+    { n: '02', t: 'Made stitch by stitch', d: 'Each piece is knitted or crocheted entirely by hand — a single throw takes days of patient work.', img: 'img/texture-bear.webp', c: 'var(--pink)' },
+    { n: '03', t: 'Finished with care', d: 'Appliqués are made separately and sewn on by hand. Every seam, button and pom-pom is checked twice.', img: 'img/elephant-detail.webp', c: 'var(--sky)' },
+    { n: '04', t: 'Packed & sent with love', d: 'Folded, tagged and dispatched from our studio in Chandigarh to doorsteps across India.', img: 'img/blanket-stack.webp', c: 'var(--mint)' },
   ]
   useLayoutEffect(() => {
     if (reduced()) return
@@ -219,23 +219,23 @@ export default function Home() {
         <div className="reel__grid">
           <div className="reel__item reel__item--big" data-reveal="scale">
             <PhotoFilm shots={[
-              { src: '/img/throw-portrait.webp', caption: 'The Granny Square Throw' },
-              { src: '/img/throw-closeup2.webp', caption: 'Every square crocheted by hand' },
-              { src: '/img/throw-relax.webp', caption: 'Made for slow, cosy days', pos: 'center 30%' },
-              { src: '/img/throw-stack.webp', caption: 'Shawl · throw · bed runner', zoomOut: true },
+              { src: 'img/throw-portrait.webp', caption: 'The Granny Square Throw' },
+              { src: 'img/throw-closeup2.webp', caption: 'Every square crocheted by hand' },
+              { src: 'img/throw-relax.webp', caption: 'Made for slow, cosy days', pos: 'center 30%' },
+              { src: 'img/throw-stack.webp', caption: 'Shawl · throw · bed runner', zoomOut: true },
             ]} />
             <span className="reel__tag">Film · Granny Square</span>
           </div>
           <div className="reel__item" data-reveal="scale">
-            <LoopVideo src="/video/yarn.mp4" poster="/video/yarn.webp" className="reel__video" label="A ball of teal yarn rolling across cloth" />
+            <LoopVideo src="video/yarn.mp4" poster="video/yarn.webp" className="reel__video" label="A ball of teal yarn rolling across cloth" />
             <span className="reel__tag">Film · Follow the thread</span>
           </div>
           <div className="reel__item" data-reveal="scale">
             <PhotoFilm shots={[
-              { src: '/img/elephant-kids.webp', caption: 'Little Haathi set', pos: 'center 30%' },
-              { src: '/img/elephant-detail.webp', caption: 'Hand-stitched appliqué' },
-              { src: '/img/blanket-burgundy-baby.webp', caption: 'Cuddles, wrapped in cable knit', pos: 'center 30%' },
-              { src: '/img/bag-green-model.webp', caption: 'Little monsters, big charm', pos: 'center 35%' },
+              { src: 'img/elephant-kids.webp', caption: 'Little Haathi set', pos: 'center 30%' },
+              { src: 'img/elephant-detail.webp', caption: 'Hand-stitched appliqué' },
+              { src: 'img/blanket-burgundy-baby.webp', caption: 'Cuddles, wrapped in cable knit', pos: 'center 30%' },
+              { src: 'img/bag-green-model.webp', caption: 'Little monsters, big charm', pos: 'center 35%' },
             ]} duration={3.6} />
             <span className="reel__tag">Film · Little ones</span>
           </div>
@@ -246,7 +246,7 @@ export default function Home() {
 
       <section className="section container roots">
         <div className="roots__img" data-reveal="left">
-          <div className="roots__frame"><img src="/img/throw-display.webp" alt="Colourful crochet shawls on display" data-parallax="0.15" /></div>
+          <div className="roots__frame"><img src="img/throw-display.webp" alt="Colourful crochet shawls on display" data-parallax="0.15" /></div>
           <span className="sticker sticker--big roots__sticker">Made in<br />India</span>
         </div>
         <div className="roots__copy" data-reveal="right">
@@ -273,7 +273,7 @@ export default function Home() {
 
       <section className="gift container">
         <div className="gift__card" data-reveal="scale">
-          <img src="/img/throw-everyday.webp" alt="" data-parallax="0.12" />
+          <img src="img/throw-everyday.webp" alt="" data-parallax="0.12" />
           <div className="gift__copy">
             <p className="eyebrow eyebrow--light">The gifting edit</p>
             <h2 className="display">The baby-shower gift<br />they’ll actually keep.</h2>
@@ -292,7 +292,7 @@ export default function Home() {
           <a className="link-arrow" href={BRAND.instagram} target="_blank" rel="noreferrer">Follow along <Arrow size={18} /></a>
         </div>
         <Marquee speed={50}>
-          {gallery.map((g, i) => <img key={g} className={`gallery__img gallery__img--${i % 3}`} src={`/img/${g}.webp`} alt="" loading="lazy" />)}
+          {gallery.map((g, i) => <img key={g} className={`gallery__img gallery__img--${i % 3}`} src={`img/${g}.webp`} alt="" loading="lazy" />)}
         </Marquee>
       </section>
 
